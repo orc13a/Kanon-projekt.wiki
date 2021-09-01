@@ -1,1 +1,1 @@
-h
+![](file:///C:/Users/Epicc/OneDrive/Dokumenter/GitHub/Kanon-projekt/KlassediagramKanon.png)
