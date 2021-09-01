@@ -1,0 +1,2 @@
+Dette Chart vil blive opdateret løbende! For at kunne holde styr på vores proces, og se om vi udføre projektet i den forventede tid.
+![](https://github.com/orc13a/Kanon-projekt/blob/main/Billedertilwiki/burndown.png)
