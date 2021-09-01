@@ -1,1 +1,1 @@
-![](https://github.com/orc13a/Kanon-projekt/blob/main/KlassediagramKanon.png)
+![](https://github.com/orc13a/Kanon-projekt/blob/main/Billedertilwiki/KlassediagramKanon.png)
