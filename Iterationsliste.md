@@ -1,0 +1,1 @@
+![](https://github.com/orc13a/Kanon-projekt/blob/main/Billedertilwiki/Iterationsliste.PNG)
